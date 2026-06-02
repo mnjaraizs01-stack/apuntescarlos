@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Apuntes de Literatura: El Siglo de Oro</title>
+    <style>
+        /* Configuración General y Modelo de Cajas */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        
+        @page {
+            size: A4;
+            margin: 18mm 15mm;
+            @bottom-right {
+                content: counter(page);
+                font-family: 'Helvetica Neue', Arial, sans-serif;
+                font-size: 9pt;
+                color: #718096;
+                font-weight: bold;
+            }
+            @bottom-left {
+                content: "Literatura Siglo de Oro — 3.º ESO";
+                font-family: 'Helvetica Neue', Arial, sans-serif;
+                font-size: 9pt;
+                color: #718096;
+            }
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 10.5pt;
+            line-height: 1.5;
+            color: #2d3748;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+
+        /* Banner del Encabezado */
+        .header-banner {
+            margin: -18mm -15mm 25px -15mm;
+            padding: 25px 15mm;
+            background: linear-gradient(135deg, #1a365d 0%, #2a4365 100%);
+            color: #ffffff;
+            border-bottom: 4px solid #d69e2e;
+        }
+        
+        .header-banner h1 {
+            margin: 0;
+            font-size: 22pt;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+        }
+        
+        .header-banner .subtitle {
+            margin: 5px 0 0 0;
+            font-size: 11pt;
+            color: #feebc8;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Tipografía */
+        h2 {
+            font-size: 14pt;
+            color: #1a365d;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 5px solid #d69e2e;
+            padding-left: 10px;
+            text-transform: uppercase;
+            letter-spacing: -0.3px;
+        }
+
+        h3 {
+            font-size: 11.5pt;
+            color: #2b6cb0;
+            margin-top: 16px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 0 0 10px 0;
+            text-align: justify;
+        }
+
+        strong {
+            color: #1a365d;
+        }
+
+        /* Estructuras de Layout Limpias para Impresión */
+        .layout-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        .layout-cell {
+            vertical-align: top;
+            padding: 0;
+        }
+
+        /* Tarjetas de Información Reutilizables */
+        .visual-card {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #2b6cb0;
+            border-radius: 4px;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+
+        .visual-card.golden {
+            background-color: #fffaf0;
+            border-color: #feebc8;
+            border-top: 3px solid #d69e2e;
+        }
+
+        .visual-card h4 {
+            margin: 0 0 6px 0;
+            color: #1a365d;
+            font-size: 11pt;
+            text-transform: uppercase;
+        }
+
+        /* Fórmulas Métricas Visuales */
+        .metric-box {
+            background-color: #edf2f7;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #2b6cb0;
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 10pt;
+        }
+
+        /* Listas Estilizadas */
+        ul, ol {
+            margin: 0 0 12px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* Etiquetas Conceptuales (Código de Color) */
+        .badge {
+            background-color: #e2e8f0;
+            color: #4a5568;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 8.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-right: 4px;
+        }
+        
+        .badge.author { background-color: #bee3f8; color: #2b6cb0; }
+        .badge.topic { background-color: #feebc8; color: #9c4221; }
+        .badge.key { background-color: #c6f6d5; color: #22543d; }
+
+        /* Estilo para Fórmulas / Citas Textuales */
+        .math {
+            font-family: 'Times New Roman', Serif;
+            font-style: italic;
+            font-weight: bold;
+            color: #c53030;
+        }
+
+        .poem-block {
+            font-family: 'Times New Roman', Serif;
+            font-size: 11pt;
+            font-style: italic;
+            line-height: 1.6;
+            margin: 12px 0 12px 30px;
+            padding-left: 15px;
+            border-left: 2px dashed #cbd5e0;
+            page-break-inside: avoid;
+        }
+
+        /* Bloques de Flujo Cronológico o Evolutivo */
+        .flow-step {
+            border-left: 3px solid #4299e1;
+            padding-left: 12px;
+            margin-left: 10px;
+            margin-bottom: 12px;
+            position: relative;
+            page-break-inside: avoid;
+        }
+
+        /* Estilos de la Batería de Ejercicios */
+        .exercise-box {
+            border: 1px solid #cbd5e0;
+            background-color: #ffffff;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+
+        .exercise-title {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+            font-size: 11pt;
+        }
+
+        .write-line {
+            border-bottom: 1px dotted #a0aec0;
+            height: 24px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        /* Prevención de Elementos Huérfanos */
+        h2, h3 {
+            page-break-after: avoid;
+        }
+        
+        .section-block {
+            margin-bottom: 25px;
+        }
+        
+        .page-break-before {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <div class="header-banner">
+        <h1>Literatura en el Siglo de Oro</h1>
+        <div class="subtitle">Material de Apoyo y Guía de Estudio • 3.º ESO</div>
+    </div>
+
+    <!-- SECCIÓN 1: MÉTRICA -->
+    <div class="section-block">
+        <h2>1. La Poesía Renacentista e Italianizante</h2>
+        <p>A principios del siglo XVI llegó a España una nueva corriente lírica procedente de Italia llamada <strong>petrarquismo</strong> (en honor al poeta Francesco Petrarca). Supuso una auténtica revolución en la métrica y recuperó géneros clásicos como las odas y las églogas.</p>
+        
+        <h3>Herramientas Métricas: Las Dos Grandes "Plantillas"</h3>
+        
+        <table class="layout-table">
+            <tr>
+                <td class="layout-cell" style="width: 48%; padding-right: 4%;">
+                    <div class="visual-card">
+                        <h4>👑 El Soneto</h4>
+                        <p>Estructura fija ideal para hablar del <strong>amor humano</strong> y la <strong>belleza idealizada</strong>.</p>
+                        <ul>
+                            <li><strong>14 versos</strong> Endecasílabos (11 sílabas).</li>
+                            <li>Distribución: <strong>2 cuartetos</strong> y <strong>2 tercetos</strong>.</li>
+                            <li>Rima consonante.</li>
+                        </ul>
+                        <div class="metric-box">Esquema: ABBA ABBA CDE CDE</div>
+                    </div>
+                </td>
+                <td class="layout-cell" style="width: 48%;">
+                    <div class="visual-card">
+                        <h4>🎵 La Lira</h4>
+                        <p>Estrofa de ritmo pausado y muy musical, perfecta para temas <strong>espirituales</strong>, íntimos y de paz.</p>
+                        <ul>
+                            <li><strong>5 versos</strong> que combinan heptasílabos (7) y endecasílabos (11).</li>
+                            <li>Rima consonante.</li>
+                        </ul>
+                        <div class="metric-box">Esquema: 7a, 11B, 7a, 7b, 11B</div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SECCIÓN 2: TIPOS DE POESÍA -->
+    <div class="section-block">
+        <h2>2. Los Tres Tipos de Poesía Renacentista</h2>
+        <p>La lírica del Siglo de Oro se divide en tres mapas o corrientes temáticas muy claras:</p>
+
+        <!-- CORRIENTE A: AMOROSA -->
+        <div class="visual-card golden">
+            <h4>A) Poesía Amorosa / Profana <span class="badge author">Garcilaso de la Vega</span></h4>
+            <p><strong>Clave:</strong> Personifica al perfecto "caballero cortesano" (soldado y poeta). Canta al amor platónico, al sufrimiento por la ausencia y a la mujer como reflejo de lo divino.</p>
+            
+            <h5 style="margin: 8px 0 4px 0; color: #7b341e;">Tópicos Literarios Activos:</h5>
+            <ul>
+                <li><span class="badge topic">Locus amoenus</span> 🌿 <em>«Lugar ameno»</em>: Naturaleza ideal (prados verdes, aguas cristalinas, brisa) donde los poetas expresan su amor.</li>
+                <li><span class="badge topic">Carpe diem</span> ⏳ <em>«Disfruta del día»</em>: Invitación a exprimir la vida y la juventud antes de envejecer.</li>
+                <li><span class="badge topic">Collige, virgo, rosas</span> 🌹 <em>«Recoge, doncella, las rosas»</em>: Variante visual que aconseja aprovechar la belleza antes de que el tiempo la marchite.</li>
+            </ul>
+            <p style="margin-top: 5px; font-size: 9.5pt;">🎨 <strong>Uso mitológico:</strong> Se inspiran en mitos clásicos (como Apolo y Dafne) para ejemplificar sus fracasos amorosos.</p>
+        </div>
+
+        <!-- CORRIENTE B: MORAL -->
+        <div class="visual-card" style="border-top-color: #319795;">
+            <h4>B) Poesía Moral / Ascética <span class="badge author">Fray Luis de León</span></h4>
+            <p><strong>Clave:</strong> Trata del esfuerzo humano en la Tierra para lograr una vida sencilla, huyendo de los lujos y el poder urbano, buscando la paz en la naturaleza.</p>
+            
+            <h5 style="margin: 8px 0 4px 0; color: #234e52;">Tópicos Literarios Activos:</h5>
+            <ul>
+                <li><span class="badge topic">Beatus ille</span> 🏞️ <em>«Dichoso aquel»</em>: Alabanza al que huye del ruido estresante de la ciudad para vivir feliz en el campo.</li>
+                <li><span class="badge topic">Aurea mediocrritas</span> ⚖️ <em>«La dorada medianía»</em>: Elogio de una existencia humilde y moderada, rechazando los excesos materiales.</li>
+            </ul>
+        </div>
+
+        <!-- CORRIENTE C: MÍSTICA -->
+        <div class="visual-card" style="border-top-color: #805ad5;">
+            <h4>C) Poesía Mística <span class="badge author">San Juan de la Cruz</span> <span class="badge author">Santa Teresa de Jesús</span></h4>
+            <p><strong>Clave:</strong> Muestra el viaje espiritual directo del alma para fundirse con Dios en un éxtasis celestial. ¡Aquí el alma "vuela al cielo"!</p>
+            <ul>
+                <li><strong>El código amoroso:</strong> Al ser una experiencia indescriptible, usan los términos del amor humano de pareja (El Alma es la <em>"Amada"</em> y Dios es el <em>"Amado"</em>).</li>
+            </ul>
+            
+            <h5 style="margin: 6px 0 4px 0; color: #44337a;">Las Tres Vías del Viaje Místico:</h5>
+            <div class="flow-step"><strong>1. Vía Purgativa:</strong> El alma se limpia de impurezas materiales mediante el desapego y la penitencia.</div>
+            <div class="flow-step"><strong>2. Vía Iluminativa:</strong> El alma recibe una luz y sabiduría divina directamente de Dios.</div>
+            <div class="flow-step" style="border-left-color: #b7791f;"><strong>3. Vía Unitiva:</strong> Unión absoluta y fusión del alma con el Creador (felicidad inefable).</div>
+            
+            <p style="font-size: 9.5pt; margin-top: 8px; background: #faf5ff; padding: 6px; border-radius: 4px;">
+                ⚖️ <strong>Diferencia de estilo:</strong> <em>San Juan</em> prefiere el lenguaje simbólico culto en liras. <em>Santa Teresa</em> opta por metros menores tradicionales y términos coloquiales para hacer la fe comprensible.
+            </p>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 3: TEATRO -->
+    <div class="section-block page-break-before">
+        <h2>3. El Teatro Renacentista y Lope de Rueda</h2>
+        <p>En el siglo XVI, el teatro vive una profunda profesionalización en España bajo la gran influencia de las compañías de la <em>Commedia dell'arte</em> italiana.</p>
+        
+        <div class="visual-card" style="border-top-color: #e53e3e;">
+            <h4>🎭 Los Corrales de Comedias (El Espacio Colectivo)</h4>
+            <p>Eran patios interiores de casas y viviendas adaptados para el espectáculo público urbano:</p>
+            <ul>
+                <li><strong>El patio:</strong> Zona central, llana y al aire libre. El público de clase baja veía las obras de pie.</li>
+                <li><strong>Los palcos o aposentos:</strong> Ventanas y balcones de los pisos elevados, reservados para nobles y autoridades.</li>
+                <li><strong>El escenario:</strong> Plataforma elevada al fondo, con cortinas y balcones que servían de decorado y camerino.</li>
+            </ul>
+        </div>
+
+        <div class="visual-card" style="border-top-color: #dd6b20;">
+            <h4>⚡ Lope de Rueda y los "Pasos"</h4>
+            <p>Lope de Rueda encabezó las primeras compañías profesionales y pasó a la historia por crear los <strong>pasos</strong>: breves piezas cómicas en prosa que se intercalaban entre los actos de las obras largas.</p>
+            <p><strong>Fórmula del éxito:</strong> Usaban un habla muy popular y personajes fijos graciosos (<em>personajes tipo</em> como los criados o los bobos) que hacían el espectáculo muy accesible para todo el mundo.</p>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 4: PROSA -->
+    <div class="section-block">
+        <h2>4. La Prosa Renacentista</h2>
+        <p>El aumento de lectores favoreció que convivieran mundos de lecturas fantásticas e idealistas con nuevas corrientes realistas:</p>
+        
+        <table class="layout-table">
+            <tr>
+                <td class="layout-cell" style="width: 48%; padding-right: 4%;">
+                    <h3 style="margin-top:0;">✨ Novelas Idealistas</h3>
+                    <div class="visual-card" style="border-top-color: #4db6ac; padding: 10px;">
+                        <strong>⚔️ De Caballerías:</strong> Héroes perfectos y corteses contra seres fantásticos (Ej: <em>Amadís de Gaula</em>).
+                    </div>
+                    <div class="visual-card" style="border-top-color: #4db6ac; padding: 10px;">
+                        <strong>🐑 Pastoriles:</strong> Pastores refinados y cultos que sufren por amor en un <em>locus amoenus</em> (Ej: <em>La Diana</em>).
+                    </div>
+                    <div class="visual-card" style="border-top-color: #4db6ac; padding: 10px;">
+                        <strong>🌙 Moriscas:</strong> Relatos idealizados de amor y caballerosidad entre cristianos y musulmanes (Ej: <em>El Abencerraje</em>).
+                    </div>
+                </td>
+                <td class="layout-cell" style="width: 48%;">
+                    <h3 style="margin-top:0;">🧱 Novela Realista</h3>
+                    <div class="visual-card" style="border-top-color: #e53e3e; height: 100%;">
+                        <strong>🎒 Novela Picaresca:</strong>
+                        <p style="font-size: 9.5pt; margin-top:5px;">El reverso absoluto del idealismo medieval. Un relato crudo y descarnado donde un pícaro o personaje humilde cuenta en primera persona sus andanzas y trampas brutales para poder sobrevivir en un entorno hostil.</p>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SECCIÓN 5: LAZARILLO -->
+    <div class="section-block page-break-before">
+        <h2>5. El Lazarillo de Tormes (1554)</h2>
+        <p>Esta maravillosa obra <strong>anónima</strong> inauguró oficialmente el género de la novela picaresca.</p>
+
+        <table class="layout-table">
+            <tr>
+                <td class="layout-cell" style="width: 48%; padding-right: 4%;">
+                    <div class="visual-card" style="border-top-color: #3182ce;">
+                        <h4>🎯 Intención Central</h4>
+                        <p>Una dura <strong>crítica social y religiosa</strong> contra la hipocresía de la época, la avaricia del clero y la obsesión falsa por la "honra" de fachadas de la España del siglo XVI.</p>
+                    </div>
+                </td>
+                <td class="layout-cell" style="width: 48%;">
+                    <div class="visual-card" style="border-top-color: #3182ce;">
+                        <h4>🎭 El Antihéroe</h4>
+                        <p>Lázaro es el reverso absoluto del caballero: no tiene linaje noble, se mueve por el instinto más básico (<strong>el hambre extrema</strong>) y vive una evolución moral negativa.</p>
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+        <h3>La Estructura: Una Carta para Explicar "El Caso"</h3>
+        <p>La novela es una <strong>novela epistolar</strong> (una carta larga) escrita en primera persona. Lázaro adulto le escribe a un personaje de rango superior (<strong>"Vuestra Merced"</strong>) para justificar sus acciones de madurez.</p>
+        
+        <div style="background-color: #fffaf0; border: 1px dashed #dd6b20; padding: 10px; margin-bottom: 15px; border-radius: 4px;">
+            ⚠️ <strong>¿Qué es "El Caso"?:</strong> Un sonado escándalo local en Toledo. Lázaro tiene un oficio estable (pregonero), pero consiente la infidelidad de su esposa con el Arcipreste de San Salvador a cambio de favores económicos y comida. Lázaro narra toda su miserable vida pasada para justificar por qué prefiere esa paz material a costa de perder la honra moral.
+        </div>
+
+        <h3>🎒 El Aprendizaje de un Pícaro: Los Tres Amos Principales</h3>
+        
+        <div class="flow-step" style="border-left-color: #e53e3e;">
+            <strong>Tratado I: El Ciego (Despertar a la fuerza)</strong>
+            <p style="font-size: 9.5pt; margin: 2px 0 0 0;">Despierta a Lázaro de su inocencia infantil a base de golpes. Le enseña de forma cruel la astucia callejera necesaria para subsistir.</p>
+        </div>
+        
+        <div class="flow-step" style="border-left-color: #dd6b20;">
+            <strong>Tratado II: El Clérigo de Maqueda (La avaricia extrema)</strong>
+            <p style="font-size: 9.5pt; margin: 2px 0 0 0;">Encarna la tacañería de la Iglesia. Mata de hambre a Lázaro a propósito teniendo la despensa llena. De ahí la frase: <span class="math">«Escaped del trueno y di en el relámpago»</span> (este amo era infinitamente peor que el ciego).</p>
+        </div>
+        
+        <div class="flow-step" style="border-left-color: #3182ce;">
+            <strong>Tratado III: El Escudero (La trampa de las apariencias)</strong>
+            <p style="font-size: 9.5pt; margin: 2px 0 0 0;">Representa el orgullo y la falsa honra de los hidalgos pobres, que prefieren pasar un hambre atroz antes que rebajarse a trabajar con las manos. Lázaro acaba teniendo lástima de él y le da de comer.</p>
+        </div>
+
+        <div class="visual-card golden" style="margin-top: 15px;">
+            <h4>🏆 ¿El Triunfo Final?</h4>
+            <p>Al terminar la obra, Lázaro declara estar en "la cumbre de toda buena fortuna". Sin embargo, es un triunfo **irónico y falso**: ha conseguido salir de la miseria aceptando vivir en la deshonra, convirtiéndose en un cínico idéntico a la sociedad egoísta que lo maltrató.</p>
+        </div>
+    </div>
+
+    <!-- EJERCICIOS EVALUACIÓN -->
+    <div class="section-block page-break-before">
+        <h2 style="border-left-color: #e53e3e;">📝 Batería de Ejercicios de Evaluación</h2>
+        <p style="font-style: italic; color: #4a5568;">Demuestra lo aprendido contestando las siguientes preguntas en los espacios en blanco.</p>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque I — Ejercicio 1: Análisis de Garcilaso de la Vega</div>
+            <p>Lee este cuarteto perteneciente al Soneto XXIII:</p>
+            <div class="poem-block">
+                En tanto que de rosa y azucena<br>
+                se muestra la color en vuestro gesto,<br>
+                y que vuestro mirar ardiente, honesto,<br>
+                enciende al corazón y lo refrena;
+            </div>
+            <p><strong>A)</strong> Realiza el cómputo de sílabas métricas del primer verso (marca sinalefas) e indica el tipo de rima:</p>
+            <div class="write-line"></div>
+            <div class="write-line"></div>
+            <p style="margin-top:10px;"><strong>B)</strong> ¿Qué tópico de la lírica amorosa se introduce aquí y qué significa brevemente?</p>
+            <div class="write-line"></div>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque I — Ejercicio 2: Clasificación de Tópicos</div>
+            <p>Clasifica los tópicos según pertenezcan a la Poesía Amorosa (Garcilaso) o a la Poesía Moral (Fray Luis):</p>
+            <p>• Aurea mediocritas: <span style="color:#718096;">____________________</span> &nbsp;&nbsp;&nbsp;&nbsp; • Locus amoenus: <span style="color:#718096;">____________________</span></p>
+            <p>• Beatus ille: <span style="color:#718096;">___________________________</span> &nbsp;&nbsp;&nbsp;&nbsp; • Collige, virgo, rosas: <span style="color:#718096;">_________________</span></p>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque I — Ejercicio 3: Comparación Poética</div>
+            <p>Explica la diferencia principal entre el objetivo de la Poesía Moral y el de la Poesía Mística:</p>
+            <div class="write-line"></div>
+            <div class="write-line"></div>
+        </div>
+
+        <div class="exercise-box page-break-before">
+            <div class="exercise-title">Bloque II — Ejercicio 4: Huecos sobre el Corral de Comedias</div>
+            <p>Completa el texto rellenando los espacios sobre los teatros del Siglo de Oro:</p>
+            <p>El público llano de menor nivel económico veía las obras de teatro de pie situándose en la zona del <span style="color:#718096;">_______________________</span>, mientras que las autoridades y clases nobles se sentaban resguardados en los <span style="color:#718096;">_______________________</span>. Los actores accedían a las tablas a través de unas cortinas colocadas en el <span style="color:#718096;">_______________________</span>.</p>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque II — Ejercicio 5: Lope de Rueda</div>
+            <p>Define brevemente qué era un "paso" y qué recursos utilizaba el autor para hacer reír al pueblo:</p>
+            <div class="write-line"></div>
+            <div class="write-line"></div>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque III — Ejercicio 6: El Lazarillo Epistolar</div>
+            <p><strong>A)</strong> ¿Por qué afirmamos que el Lazarillo es una novela de estructura epistolar?</p>
+            <div class="write-line"></div>
+            <p style="margin-top:10px;"><strong>B)</strong> ¿Qué es exactamente "el caso" que Lázaro intenta justificar ante Vuestra Merced?</p>
+            <div class="write-line"></div>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque III — Ejercicio 7: Interpretación del Pícaro</div>
+            <p>Explica qué quiere decir Lázaro con la expresión métrica: <span class="math">«Escapé del trueno y di en el relámpago»</span> al pasar del ciego al clérigo:</p>
+            <div class="write-line"></div>
+            <div class="write-line"></div>
+        </div>
+
+        <div class="exercise-box">
+            <div class="exercise-title">Bloque III — Ejercicio 8: La Figura del Antihéroe</div>
+            <p>¿Por qué consideramos a Lázaro un "antihéroe"? Explica cómo cambia su personalidad desde el Tratado I hasta el final:</p>
+            <div class="write-line"></div>
+            <div class="write-line"></div>
+        </div>
+    </div>
+
+</body>
+</html>
